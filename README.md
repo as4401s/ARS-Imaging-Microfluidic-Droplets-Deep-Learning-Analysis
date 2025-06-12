@@ -64,4 +64,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Citation
 
-Graf, M., Sarkar, A., Svensson, C.-M., Munser, A.-S., Schröder, S., Hengoju, S., Rosenbaum, M. A., & Figge, M. T. (2025). Rapid detection of microbial antibiotic susceptibility via deep learning supported analysis of angle-resolved scattered-light images of picoliter droplet cultivations. *Sensors and Actuators B: Chemical, 424*, Article 136866. https://doi.org/10.1016/j.snb.2024.01596X  
+Graf, M., Sarkar, A., Svensson, C.-M., Munser, A.-S., Schröder, S., Hengoju, S., Rosenbaum, M. A., & Figge, M. T. (2025). Rapid detection of microbial antibiotic susceptibility via deep learning supported analysis of angle-resolved scattered-light images of picoliter droplet cultivations. *Sensors and Actuators B: Chemical, 424*, Article 136866. 
+doi: 10.1016/j.snb.2024.136866  
