@@ -12,6 +12,8 @@ Adolf-Reichwein-Straße 23
 
 ---
 
+Link to Paper - https://www.sciencedirect.com/science/article/pii/S092540052401596X?via%3Dihub 
+
 ## Background
 
 This repository provides the code to process angle-resolved scattering (ARS) images of microfluidic droplets for rapid, label-free detection of bacterial growth and antibiotic susceptibility. A convolutional neural network analyzes ARS images captured over time to predict microbial growth in picoliter droplets, enabling phenotypic antibiotic susceptibility testing within 1–2 hours.
